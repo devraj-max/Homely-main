@@ -26,5 +26,9 @@ This is the online food ordering web application made using React.JS and CSS for
 ### 5. React-Scroll
 ### 6. sweetalert.js
 
-## Hosted Application Link
 
+## Homely - Your Own Food Shop
+
+🔗 **Live Demo:** https://homely-main-git-main-devraj-s-projects2.vercel.app/
+
+This is an online food ordering web application built using React.js, Context API, and CSS. It showcases my frontend development skills through a responsive and user-friendly interface.
